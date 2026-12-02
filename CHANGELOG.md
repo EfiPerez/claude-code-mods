@@ -1,5 +1,9 @@
 # Changelog
 
+## [task-progress 1.1.1] - 2026-12-02
+### Changed
+- Claude is now told that the task list must always cover the whole job from start to finish: every phase or part is its own task, finished tasks stay on the list (one done step each), and later tasks are listed with pending steps, in every update
+
 ## [task-progress 1.1.0] - 2026-11-19
 ### Added
 - Claude Desktop: a **Tasks** side panel replaces the line above the prompt. It shows the current task with all its steps, the other tasks as one line each, and the other chats working right now (project folder, goal, percentage). `/tasks-panel` opens it again after you close it
