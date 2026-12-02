@@ -1,6 +1,6 @@
 {
   "name": "task-progress",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Shows Claude's task list while it works: a side panel in Claude Desktop (with the other chats working right now), a progress line above the prompt in the terminal, and an optional Tasks sidebar for VS Code, Cursor, Windsurf or VSCodium (install it with /install-viewer).",
   "author": {
     "name": "Efi Perez"
